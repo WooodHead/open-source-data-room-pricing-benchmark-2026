@@ -1,10 +1,17 @@
-vendor,plan,currency,annual_base_per_month,billing_model,included_seats,extra_seat_per_month,page_analytics,nda_gating,dynamic_watermark,client_portals,mcp_api,verified_date,source_url
-Papermark,Free,EUR,0.00,flat_plus_extra_seat,1,,true,false,false,false,false,2026-12-24,https://www.papermark.com/pricing
-Papermark,Pro,EUR,24.00,flat_plus_extra_seat,1,,true,false,false,false,false,2026-12-24,https://www.papermark.com/pricing
-Papermark,Business,EUR,59.00,flat_plus_extra_seat,3,20.00,true,false,false,false,true,2026-12-24,https://www.papermark.com/pricing
-Papermark,Data Rooms,EUR,99.00,flat_plus_extra_seat,3,33.00,true,true,true,false,true,2026-12-24,https://www.papermark.com/pricing
-Notion,Plus,USD,10.00,per_seat,1,10.00,false,false,false,false,false,2026-12-21,https://www.notion.com/pricing
-Notion,Business,USD,20.00,per_seat,1,20.00,false,false,false,false,false,2026-12-21,https://www.notion.com/pricing
-FuseBase,Solo,USD,32.00,flat_capped,1,,false,false,false,true,false,2026-12-21,https://thefusebase.com/pricing/
-FuseBase,Essentials,USD,82.00,flat_capped,5,,false,false,false,true,false,2026-12-21,https://thefusebase.com/pricing/
-FuseBase,Advanced,USD,266.00,flat_capped,50,,false,false,false,true,false,2026-12-21,https://thefusebase.com/pricing/
+vendor,plan,currency,annual_base_per_month,monthly_base_per_month,billing_model,included_seats,extra_seat_per_month,monthly_extra_seat_per_month,page_analytics,nda_gating,dynamic_watermark,client_portals,mcp_api,verified_date,source_url
+Papermark,Free,USD,0.00,0.00,flat_plus_extra_seat,1,,,true,false,false,false,false,2026-12-27,https://www.papermark.com/pricing
+Papermark,Pro,USD,29.00,35.00,flat_plus_extra_seat,1,,,true,false,false,false,false,2026-12-27,https://www.papermark.com/pricing
+Papermark,Business,USD,69.00,90.00,flat_plus_extra_seat,3,23.00,30.00,true,false,false,false,true,2026-12-27,https://www.papermark.com/pricing
+Papermark,Data Rooms,USD,119.00,179.00,flat_plus_extra_seat,3,40.00,60.00,true,true,true,false,true,2026-12-27,https://www.papermark.com/pricing
+DocSend,Personal,USD,10.00,15.00,per_seat,1,10.00,15.00,true,false,false,false,false,2026-12-27,https://www.docsend.com/pricing/
+DocSend,Standard,USD,45.00,65.00,per_seat,1,45.00,65.00,true,false,false,false,false,2026-12-27,https://www.docsend.com/pricing/
+DocSend,Advanced,USD,150.00,250.00,flat_capped,3,,,true,true,true,false,false,2026-12-27,https://www.docsend.com/pricing/
+DocSend,Advanced Data Rooms,USD,180.00,300.00,flat_capped,3,,,true,true,true,false,false,2026-12-27,https://www.docsend.com/pricing/
+Digify,Pro,USD,150.00,200.00,flat_capped,1,,,true,true,false,false,false,2026-12-27,https://digify.com/pricing/
+Digify,Team,USD,375.00,530.00,flat_capped,3,,,true,true,true,false,false,2026-12-27,https://digify.com/pricing/
+Digify,Business,USD,1500.00,2000.00,flat_capped,5,,,true,true,true,false,true,2026-12-27,https://digify.com/pricing/
+Notion,Plus,USD,10.00,,per_seat,1,10.00,,false,false,false,false,false,2026-12-21,https://www.notion.com/pricing
+Notion,Business,USD,20.00,,per_seat,1,20.00,,false,false,false,false,false,2026-12-21,https://www.notion.com/pricing
+FuseBase,Solo,USD,32.00,39.00,flat_capped,1,,,false,false,false,true,false,2026-12-21,https://thefusebase.com/pricing/
+FuseBase,Essentials,USD,82.00,99.00,flat_capped,5,,,false,false,false,true,false,2026-12-21,https://thefusebase.com/pricing/
+FuseBase,Advanced,USD,266.00,399.00,flat_capped,50,,,false,false,false,true,false,2026-12-21,https://thefusebase.com/pricing/
